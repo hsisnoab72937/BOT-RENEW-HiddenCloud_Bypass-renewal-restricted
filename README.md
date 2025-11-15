@@ -2,6 +2,8 @@
 
 ![Demo](pictures/output2.gif)
 
+**📖 [中文版README](README_zh.md)** | English README
+
 Ce dépôt contient un script Python (Playwright) qui automatise le renouvellement d'un service HidenCloud : ouvrir le tableau de bord, cliquer sur "Renouveler", créer la facture et, si explicitement autorisé, déclencher le paiement.
 
 Le principe : automatiser les actions répétitives tout en gardant la décision finale (paiement) sous contrôle humain.
@@ -54,12 +56,12 @@ Exemple minimal :
 
 ```json
 {
-	"service_manage_url": "https://panel.hidencloud.example/manage",
-	"base_url": "https://panel.hidencloud.example",
-	"cookies": {
-		"session": "PASTE_YOUR_COOKIE"
-	},
-	"discord_webhook": "https://discordapp.com/api/webhooks/..."
+    "service_manage_url": "https://panel.hidencloud.example/manage",
+    "base_url": "https://panel.hidencloud.example",
+    "cookies": {
+        "session": "PASTE_YOUR_COOKIE"
+    },
+    "discord_webhook": "https://discordapp.com/api/webhooks/..."
 }
 ```
 
